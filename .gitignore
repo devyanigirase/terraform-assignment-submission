@@ -1,0 +1,8 @@
+.terraform/
+**/.terraform/
+*.tfstate
+*.tfstate.*
+terraform-debug.log
+*.tfvars
+*.tfvars.json
+crash.log
